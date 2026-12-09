@@ -37,16 +37,6 @@
       "addLabels": ["automerge"],
       "automerge": true,
       "platformAutomerge": true
-    },
-    {
-      "description": "INC-1896: pause Terraform provider updates during the HashiCorp CI breach investigation. Remove when the incident is resolved.",
-      "matchDatasources": ["terraform-provider"],
-      "enabled": false
-    },
-    {
-      "description": "INC-1896: pause Terraform CLI updates during the HashiCorp CI breach investigation. Remove when the incident is resolved.",
-      "matchPackageNames": ["hashicorp/terraform", "terraform"],
-      "enabled": false
     }
   ]
 }
